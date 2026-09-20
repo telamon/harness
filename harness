@@ -452,7 +452,7 @@ tool_exec() {
   if ((tool_feedback)); then
     if ((RAW_OUTPUT)); then
       output=$(tee \
-        >(jq -MRc '{role: "harness", type: "tool_output", text: .}' >&"$notify_fd") \
+        >(jq -MRc --unbuffered '{role: "harness", type: "tool_output", text: .}' >&"$notify_fd") \
         <&"$tool_read_fd"; printf '\001')
     else
       if ((VERBOSITY >= 3)); then

@@ -7,7 +7,8 @@ endpoint=$1
 request=$(jq -c '
   del(.think)
   | .messages |= (
-      reduce .[] as $message (
+      (map(select(.role == "system")) + map(select(.role != "system")))
+      | reduce .[] as $message (
         {pending_calls: [], messages: []};
         if $message.role == "assistant" then
           ($message.tool_calls // []) as $calls
