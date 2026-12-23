@@ -16,6 +16,8 @@ __A:__ Because why is every other harness bundling an imaginary OS compared to t
 
 ![prompt screenshot](./promo.png)
 
+### [harness-rust](https://github.com/telamon/harness-rust) is released!
+
 ## Usage
 
 Install:
