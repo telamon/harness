@@ -10,6 +10,12 @@ Harness is written in bash, and uses `curl` and `jq` only.
 
 Harness is **feature complete**.
 
+__Q:__ Why? \
+__A:__ Because why is every other harness bundling an imaginary OS compared to the real system it's running on? \
+\- wouldn't it be easier to just let agents glop the manual?
+
+![prompt screenshot](./promo.png)
+
 ## Usage
 
 Install:
